@@ -12,17 +12,13 @@
 
 ## 截图
 
-| 首页 | 输入项目并查询 |
+###| 首页 | 
 | --- | --- |
-| <img src="screenshots/01-打开软件首页.png" width="420"> | <img src="screenshots/02-输入项目并查询.png" width="420"> |
+| <img src="screenshots/01-打开软件首页.png" width="420"> |
 
-| 挑选安装包 | 下载中可取消 |
+###| 选择版本 |  
 | --- | --- |
-| <img src="screenshots/05-选择安装包.png" width="420"> | <img src="screenshots/06-下载中可取消.png" width="420"> |
-
-| 下载完成 | 没有安装包自动下源码 |
-| --- | --- |
-| <img src="screenshots/07-下载完成.png" width="420"> | <img src="screenshots/09-没有安装包自动下源码.png" width="420"> |
+| <img src="screenshots/03-选中版本.png" width="420"> |
 
 截图在 [`screenshots/`](screenshots/)
 
