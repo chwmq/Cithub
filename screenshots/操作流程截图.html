@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CITHUB++ · 操作流程截图</title>
+<style>
+  :root {
+    --ink: #16171c;
+    --sub: #555a67;
+    --dim: #8b909c;
+    --line: #e6e8ee;
+    --card: #ffffff;
+    --bg: #f6f7f9;
+    --radius: 22px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: -apple-system, "SF Pro Text", "PingFang SC", "Microsoft YaHei UI", "Segoe UI", sans-serif;
+    color: var(--ink);
+    background:
+      radial-gradient(1100px 520px at 12% -8%, #ffffff 0%, rgba(255,255,255,0) 60%),
+      radial-gradient(900px 500px at 100% 0%, #eef0f4 0%, rgba(238,240,244,0) 55%),
+      var(--bg);
+    -webkit-font-smoothing: antialiased;
+  }
+  header {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 56px 24px 22px;
+  }
+  .dots { display: inline-flex; gap: 8px; margin-bottom: 24px; }
+  .dots i { width: 13px; height: 13px; border-radius: 50%; display: block; }
+  .dots i:nth-child(1) { background: #ff5f57; }
+  .dots i:nth-child(2) { background: #febc2e; }
+  .dots i:nth-child(3) { background: #28c840; }
+  h1 {
+    font-size: clamp(30px, 4.2vw, 46px);
+    letter-spacing: -0.02em;
+    margin: 0 0 12px;
+    font-weight: 800;
+  }
+  header p { margin: 0; color: var(--sub); font-size: 16px; line-height: 1.75; max-width: 760px; }
+  .flow {
+    display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px;
+  }
+  .flow span {
+    font-size: 13px; color: var(--ink); background: rgba(255,255,255,.86);
+    border: 1px solid var(--line); border-radius: 999px; padding: 7px 15px;
+    box-shadow: 0 6px 18px rgba(22,23,28,.05);
+  }
+  .flow b { color: var(--dim); font-weight: 600; margin-right: 6px; }
+  main {
+    max-width: 1180px; margin: 0 auto; padding: 12px 24px 80px;
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap: 26px;
+  }
+  figure {
+    margin: 0; background: var(--card); border: 1px solid var(--line);
+    border-radius: var(--radius); overflow: hidden;
+    box-shadow: 0 18px 46px rgba(22,23,28,.07), 0 2px 6px rgba(22,23,28,.04);
+    transition: transform .25s ease, box-shadow .25s ease;
+  }
+  figure:hover { transform: translateY(-3px); box-shadow: 0 26px 60px rgba(22,23,28,.11), 0 2px 6px rgba(22,23,28,.05); }
+  figure.wide { grid-column: 1 / -1; }
+  .shot { position: relative; background: #f1f2f5; cursor: zoom-in; }
+  .shot img { display: block; width: 100%; height: auto; }
+  .no {
+    position: absolute; top: 14px; left: 14px; min-width: 34px; height: 34px; padding: 0 10px;
+    display: inline-flex; align-items: center; justify-content: center;
+    background: rgba(16,17,22,.86); color: #fff; font-size: 13px; font-weight: 700;
+    border-radius: 999px; letter-spacing: .02em; backdrop-filter: blur(6px);
+  }
+  figcaption { padding: 18px 20px 20px; }
+  figcaption strong { display: block; font-size: 17px; margin-bottom: 6px; letter-spacing: -.01em; }
+  figcaption p { margin: 0; color: var(--sub); font-size: 14px; line-height: 1.7; }
+  footer { text-align: center; color: var(--dim); font-size: 13px; padding: 0 24px 50px; }
+  .lb {
+    position: fixed; inset: 0; z-index: 20; display: none; align-items: center; justify-content: center;
+    padding: 28px; background: rgba(14,15,19,.78); backdrop-filter: blur(10px); cursor: zoom-out;
+  }
+  .lb.on { display: flex; }
+  .lb img { max-width: 100%; max-height: 100%; border-radius: 14px; box-shadow: 0 30px 80px rgba(0,0,0,.45); }
+  @media (max-width: 640px) { header { padding-top: 36px; } main { padding: 8px 14px 60px; gap: 18px; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="dots"><i></i><i></i><i></i></div>
+  <h1>CITHUB++</h1>
+  <p>白底黑白液态玻璃界面：输入 GitHub 公开仓库，选一个版本，软件优先从它的发布资源里找出 <b>.exe / .msi</b> 安装包并直接保存到系统“下载”文件夹；如果这个版本没有安装包，就自动改为下载源码 ZIP 压缩包。大文件会自动拆成 4 个连接分段并发下载；下载中可随时取消，网络卡住会自动重连并从断点续传。进度条在连接阶段循环移动，下载中持续流动并带随机小幅抖动。下面 16 张截图全部是软件真实运行画面，点任意一张可以放大。</p>
+  <div class="flow">
+    <span><b>01</b>打开软件</span>
+    <span><b>02</b>查询版本</span>
+    <span><b>03</b>选中版本</span>
+    <span><b>04</b>查找安装包</span>
+    <span><b>05</b>选择安装包</span>
+    <span><b>06</b>下载中（可取消）</span>
+    <span><b>07</b>下载完成</span>
+    <span><b>08–13</b>常见情况提示</span>
+    <span><b>14</b>连接下载服务器</span>
+    <span><b>15</b>格式提示</span>
+    <span><b>16</b>自动改下源码</span>
+  </div>
+</header>
+
+<main>
+  <figure>
+    <div class="shot"><span class="no">01</span><img src="01-打开软件首页.png" alt="打开软件首页"></div>
+    <figcaption><strong>打开软件首页</strong><p>白色云雾背景、浅灰液态玻璃输入框、左上角放大后的红黄绿窗口按钮（关闭 / 最小化 / 最大化，悬停显示图标，热区够大好点）。中间只留标题和一个输入框，没有多余说明。</p></figcaption>
+  </figure>
+
+  <figure>
+    <div class="shot"><span class="no">02</span><img src="02-输入项目并查询.png" alt="输入项目并查询"></div>
+    <figcaption><strong>输入项目并查询</strong><p>填“作者/项目名”或直接粘贴仓库链接，点“查询”或按回车。查询中标题变成“正在获取版本”。</p></figcaption>
+  </figure>
+
+  <figure class="wide">
+    <div class="shot"><span class="no">03</span><img src="03-选中版本.png" alt="选中版本"></div>
+    <figcaption><strong>选中一个版本</strong><p>列出该仓库的全部版本（截图里是 8 个），点击任意一行即选中，底部出现“下载 v2.1.0 版本”。版本较多时可在右上角直接筛选。</p></figcaption>
+  </figure>
+
+  <figure>
+    <div class="shot"><span class="no">04</span><img src="04-正在查找安装包.png" alt="正在查找安装包"></div>
+    <figcaption><strong>正在查找安装包</strong><p>不需要用户去翻 Release 页面：软件自动读取这个版本的发布资源，只看 .exe / .msi。查找过程中也可以点“取消下载”中止。</p></figcaption>
+  </figure>
+
+  <figure>
+    <div class="shot"><span class="no">05</span><img src="05-选择安装包.png" alt="选择安装包"></div>
+    <figcaption><strong>一个版本有多个安装包时</strong><p>同时提供 .exe 与 .msi 时会列出来，点哪一个就下载哪一个；只有一个安装包时直接开始下载。</p></figcaption>
+  </figure>
+
+  <figure>
+    <div class="shot"><span class="no">06</span><img src="06-下载中可取消.png" alt="下载中可取消"></div>
+    <figcaption><strong>下载中，可随时取消</strong><p>水墨感的液态进度球加进度条，实时显示已接收大小。进度条内的白色高光持续循环扫过，并在 0%～5% 范围内随机小幅变化，即使下载暂时卡住也不会完全静止。大文件会自动拆成 4 段并发下载。点“取消下载”（或右上角 ×、Esc）立即中止并清理未完成的临时文件；网络卡住超过 8 秒会自动重连并从断点继续。</p></figcaption>
+  </figure>
+
+  <figure>
+    <div class="shot"><span class="no">07</span><img src="07-下载完成.png" alt="下载完成"></div>
+    <figcaption><strong>下载完成</strong><p>安装包已直接保存到系统的“下载”文件夹，可一键打开文件夹、直接打开文件或继续下载别的版本。</p></figcaption>
+  </figure>
+
+  <figure>
+    <div class="shot"><span class="no">08</span><img src="08-下载中断可重试.png" alt="下载中断可重试"></div>
+    <figcaption><strong>下载中断可重试</strong><p>自动重连多次仍没有进展时才提示错误，已清理不完整的文件，点“重试”即可再来一次。</p></figcaption>
+  </figure>
+
+  <figure>
+    <div class="shot"><span class="no">09</span><img src="09-没有安装包自动下源码.png" alt="没有安装包自动下源码"></div>
+    <figcaption><strong>没有安装包时自动改下源码</strong><p>如果这个版本没有 .exe / .msi 安装包，软件不会卡在错误页，而是直接从 GitHub 下载该版本的源码 ZIP（不消耗查询额度），完成后同样可以打开文件夹、打开文件或继续下载。</p></figcaption>
+  </figure>
+
+  <figure>
+    <div class="shot"><span class="no">10</span><img src="10-使用说明.png" alt="使用说明"></div>
+    <figcaption><strong>使用说明</strong><p>点右上角“?”弹出的简短说明，四句话讲清怎么用、文件保存在哪里、没有安装包时会怎样。</p></figcaption>
+  </figure>
+
+  <figure>
+    <div class="shot"><span class="no">11</span><img src="11-项目没有版本.png" alt="项目没有版本"></div>
+    <figcaption><strong>项目还没有发布版本</strong><p>仓库存在但没有任何 tag 时，给出平和明确的提示，而不是空白列表。</p></figcaption>
+  </figure>
+
+  <figure>
+    <div class="shot"><span class="no">12</span><img src="12-仓库不存在.png" alt="仓库不存在"></div>
+    <figcaption><strong>没有找到这个公开仓库</strong><p>名字写错、仓库被删除或是私有仓库时，提示可能的原因和检查方法。</p></figcaption>
+  </figure>
+
+  <figure>
+    <div class="shot"><span class="no">13</span><img src="13-查询太频繁.png" alt="查询太频繁"></div>
+    <figcaption><strong>查询太频繁被限流</strong><p>GitHub 对未登录访问的查询额度是每小时 60 次，用完后会说明原因与恢复办法，不是软件故障。</p></figcaption>
+  </figure>
+
+  <figure>
+    <div class="shot"><span class="no">14</span><img src="14-连接下载服务器.png" alt="连接下载服务器"></div>
+    <figcaption><strong>连接下载服务器</strong><p>还没收到数据时，进度条显示循环移动的墨色光段，进度球内的液体晃动并旋转，说明软件正在连接；连接不稳定时会显示重试进度，随时可以取消。</p></figcaption>
+  </figure>
+
+  <figure>
+    <div class="shot"><span class="no">15</span><img src="15-格式不对.png" alt="格式提示"></div>
+    <figcaption><strong>格式不对时给出温和提示</strong><p>输入不符合“作者/项目名”格式时，用一句通俗的话说明哪里不对、该怎么改，不显示“例如”或任何示例。</p></figcaption>
+  </figure>
+
+  <figure>
+    <div class="shot"><span class="no">16</span><img src="16-正在下载源码压缩包.png" alt="正在下载源码压缩包"></div>
+    <figcaption><strong>正在下载源码压缩包</strong><p>没有安装包时自动切换到源码 ZIP，弹层标题和进度都会明确显示正在下载源码压缩包，同样支持取消、断点续传与进度条动画。</p></figcaption>
+  </figure>
+</main>
+
+<footer>CITHUB++ · 截图取自软件真实界面（1251 × 926）</footer>
+
+<div class="lb" id="lb"><img alt=""></div>
+<script>
+  const lb = document.getElementById('lb');
+  const lbImg = lb.querySelector('img');
+  document.querySelectorAll('.shot').forEach(el => {
+    el.addEventListener('click', () => {
+      lbImg.src = el.querySelector('img').src;
+      lb.classList.add('on');
+    });
+  });
+  lb.addEventListener('click', () => lb.classList.remove('on'));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('on'); });
+</script>
+</body>
+</html>
