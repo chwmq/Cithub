@@ -1,4 +1,4 @@
-# CITHUB++：全网 GitHub 里的好软件一键下载到你的电脑
+# CITHUB++：可以一键安装GitHub里的好软件到本地
 
 **By CHWMQ**
 
