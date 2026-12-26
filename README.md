@@ -12,13 +12,9 @@
 
 ## 截图
 
-| 首页 |
-| --- |
-| <img src="screenshots/01-打开软件首页.png" alt="首页" width="420"> |
-
-| 选择版本 |
-| --- |
-| <img src="screenshots/03-选中版本.png" alt="选择版本" width="420"> |
+| 首页 | 选择版本 |
+| --- | --- |
+| <img src="screenshots/01-打开软件首页.png" alt="首页" width="400"> | <img src="screenshots/03-选中版本.png" alt="选择版本" width="400"> |
 
 截图在 [`screenshots/`](screenshots/)
 
