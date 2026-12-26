@@ -2,6 +2,8 @@
 
 **By CHWMQ**
 
+## 下载链接：[https://chwmq.github.io/Cithub/](https://chwmq.github.io/Cithub/)
+
 输入 GitHub 公开项目的 `作者/项目名`，列出全部版本，选一个，把对应的 `.exe` / `.msi` 安装包下到电脑的“下载”文件夹；没有安装包就自动下源码压缩包。双击就能用，不打开浏览器。
 
 ## 功能
