@@ -1,4 +1,4 @@
-# CITHUB++：可以一键安装GitHub里的软件到本地
+# CITHUB++：一键安装GitHub里的软件到本地
 
 **By CHWMQ**
 
