@@ -1,8 +1,10 @@
 # CITHUB++：全网 GitHub 里的好软件一键下载到你的电脑
 
-By CHWMQ
+**By CHWMQ**
 
-：输入 GitHub 公开项目的 `作者/项目名`，列出全部版本，选一个，把对应的 `.exe` / `.msi` 安装包下到电脑的“下载”文件夹；没有安装包就自动下源码压缩包。双击就能用，不打开浏览器。
+© 2026 CHWMQ · GitHub: [github.com/chwmq](https://github.com/chwmq) · 主页: [chwmq.github.io](https://chwmq.github.io)
+
+输入 GitHub 公开项目的 `作者/项目名`，列出全部版本，选一个，把对应的 `.exe` / `.msi` 安装包下到电脑的“下载”文件夹；没有安装包就自动下源码压缩包。双击就能用，不打开浏览器。
 
 ## 功能
 
@@ -10,7 +12,23 @@ By CHWMQ
 - **找安装包**：优先下 `.exe` / `.msi`；有好几个让你挑；一个都没有就自动改下源码 zip。
 - **下载稳**：自动重连、断点续传；大文件自动多连接分段下。
 - **随时取消**：点“取消下载”或按 Esc 立刻停，半截文件顺手删掉。
-- **界面**：白底黑白液态玻璃。
+- **界面**：白底黑白液态玻璃；左上角红黄绿三个圆点分别是 关闭 / 最小化 / 最大化。
+
+## 截图
+
+| 首页 | 输入项目并查询 |
+| --- | --- |
+| <img src="screenshots/01-打开软件首页.png" width="420"> | <img src="screenshots/02-输入项目并查询.png" width="420"> |
+
+| 挑选安装包 | 下载中可取消 |
+| --- | --- |
+| <img src="screenshots/05-选择安装包.png" width="420"> | <img src="screenshots/06-下载中可取消.png" width="420"> |
+
+| 下载完成 | 没有安装包自动下源码 |
+| --- | --- |
+| <img src="screenshots/07-下载完成.png" width="420"> | <img src="screenshots/09-没有安装包自动下源码.png" width="420"> |
+
+更多截图在 [`screenshots/`](screenshots/)，或者直接打开 [`操作流程截图.html`](screenshots/操作流程截图.html) 看整套流程。
 
 ## 怎么用
 
@@ -47,13 +65,6 @@ liquid.py            液态玻璃绘制
 assets/              图标（icon.png / app.ico）
 tests/test_core.py   核心测试
 screenshots/         运行截图（操作流程截图.html 可直接看）
-docs/技术说明.md      更细的技术细节
 ```
-
-## 协议
-
-MIT，见 [LICENSE](LICENSE)。
-
----
 
 © 2026 CHWMQ · [github.com/chwmq](https://github.com/chwmq) · [chwmq.github.io](https://chwmq.github.io)
