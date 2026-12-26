@@ -18,7 +18,7 @@
 
 更多截图在 [`screenshots/`](screenshots/)
 
-## 怎么用
+## How to use?
 
 1. 在输入框里填 `作者/项目名`（如 `HloongDev/Lumedesktop`），也可以直接粘项目链接，回车或点“查询”。
 2. 点一行选中版本，再点底下的“下载”。
@@ -39,15 +39,30 @@
 | 电脑的磁盘空间不够了 | 保存位置空间不足 | 清理“下载”文件夹或换目录 |
 | 收到的安装包和 GitHub 标称的大小不一致 | 链路异常或文件被截断 | 自动清理后重试 |
 
-## 自己打包 / 测试
+## 5. 从源码运行 / 重新打包
 
-需要 Python 3.8 + Pillow + PyInstaller：
-
-```bat
-build_exe.bat
-python -m unittest discover -s tests
-python desktop_app.py --self-test
+```bash
+pip install pillow
+python desktop_app.py                      # 运行源码版
+python desktop_app.py --download-dir D:\安装包
 ```
+
+- 界面全部由 Pillow 画在一张 Tk 画布上，输入框是浮在画布上的原生 `tk.Entry`；动画约 20–30 帧/秒。
+- `liquid.py` 负责黑白液态玻璃视觉：白色云雾背景、毛玻璃绘制、流动银灰玻璃边、水墨进度球、渐变字与光晕。
+
+**重新打包 exe**：双击 `build_exe.bat`（需要一个同时装有 tkinter、PyInstaller、Pillow 的 Python，`pip install pyinstaller pillow`）。脚本先由 `assets\icon.png` 生成 `assets\app.ico`，再用 PyInstaller 打包为 `dist\CITHUB++.exe`（会把 `assets\icon.png` 一并打进 exe 作为运行时窗口图标）。
+
+**内置验证命令**
+
+```bash
+python desktop_app.py --self-test --report report.txt     # 界面 / 流程自检（模拟服务，不联网）
+dist\CITHUB++.exe --self-test --report report.txt
+python desktop_app.py --live-test notepad-plus-plus/notepad-plus-plus --tag v8.9.9.1 --asset-index 2 --report live.txt
+```
+
+`--demo home|help|search|select|empty|error|limited|preparing|choose|download|download-error|done|no-installer|source` 用模拟数据把界面切到指定状态，仅用于开发时截图检查（`source` 为正在下载源码 ZIP，`no-installer` 为没有安装包时自动改下源码的完成页）。
+
+---
 
 ## 安全与隐私
 
@@ -63,7 +78,7 @@ python desktop_app.py --self-test
   - 有 多个 安装包（例如同时有 Setup.exe 和 LumeSetup.msi）→ 弹层列出名称与大小，点哪个下哪个；
   - 没有安装包（只有 Source code (zip)/(tar.gz)、*.yml、*.blockmap、*.zip 等，或该版本没有 Release / 发布信息暂时读不到）→ 不报错，直接改为下载该版本的源码 ZIP（走 codeload.github.com，不消耗查询额度），完成页标题显示“源码已下载”；
 
-    ## 项目结构
+## 项目结构
 
 ```
 .
